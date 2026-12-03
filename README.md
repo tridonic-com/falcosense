@@ -1,6 +1,6 @@
-# falcosense
+# falcoSENSE Python library
 
-Async Python client for the [Tridonic FalcoSENSE](https://www.tridonic.com/de/int/product/32878)
+Async Python client for the [Tridonic falcoSENSE](https://www.tridonic.com/de/int/product/32878)
 people-counting / occupancy sensor.
 
 It wraps the device's two local APIs:
@@ -11,7 +11,7 @@ It wraps the device's two local APIs:
 
 No external MQTT broker is required; the client connects directly to the device.
 
-This library is primarily developed to back the FalcoSENSE
+This library is primarily developed to back the falcoSENSE
 [Home Assistant](https://www.home-assistant.io/) integration, but has no
 Home Assistant dependency.
 
